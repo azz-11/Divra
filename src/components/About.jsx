@@ -86,10 +86,9 @@ export default function About({ reduced }) {
               <span className="h-px w-10 bg-brand-light/60" />
               {t('من نحن')}
             </span>
-            <h1 data-reveal className="font-cairo text-4xl font-black leading-[1.25] sm:text-5xl xl:text-6xl">
-              {t('هوية سعودية…')}
-              <br />
-              <span className="text-gradient">{t('بتفاصيل استثنائية')}</span>
+            <h1 data-reveal className="font-cairo text-4xl font-black leading-[1.6] sm:text-5xl xl:text-6xl">
+              <span className="block">{t('هوية سعودية…')}</span>
+              <span className="text-gradient mt-2 block pb-2">{t('بتفاصيل استثنائية')}</span>
             </h1>
 
             <p data-reveal className="mt-8 text-lg leading-loose text-text">
